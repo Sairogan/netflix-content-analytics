@@ -10,7 +10,8 @@ An end-to-end descriptive analytics project using **MySQL** and **Microsoft Powe
 
 The project explores catalogue composition, release-year trends, content themes, categories, and data quality through an interactive four-page Power BI report.
 
-![Project title slide](screenshots/project-title.png)
+<img width="1440" height="811" alt="project-title" src="https://github.com/user-attachments/assets/f602ebf2-5b17-4680-8179-8a5eaa42bc84" />
+
 
 ### Project at a glance
 
@@ -24,7 +25,8 @@ The project explores catalogue composition, release-year trends, content themes,
 | BI / visualisation | Microsoft Power BI |
 | Main Power BI table | `netflix_clean` |
 
-![Dataset at a glance](screenshots/dataset-at-a-glance.png)
+<img width="1440" height="811" alt="dataset-at-a-glance" src="https://github.com/user-attachments/assets/10b9f6bc-5619-4e3d-a8b5-ac9c512ba638" />
+
 
 ## Business problem and objectives
 
@@ -80,7 +82,7 @@ This is a Netflix-style learning dataset and should not be represented as an off
 
 The report is organised into four pages.
 
-![Dashboard pages overview from the project presentation](screenshots/dashboard-pages-overview.png)
+<img width="1440" height="811" alt="dashboard-pages-overview" src="https://github.com/user-attachments/assets/f7271a78-fcc4-4784-a734-bde31b50a23a" />
 
 ### 1. Executive Overview
 
@@ -208,7 +210,8 @@ CALCULATE(
 - Synthetic records do not establish real-world Netflix availability.
 - Results depend on populated fields and the slicer selections applied by the report user.
 
-![Outcomes and limitations slide](screenshots/outcomes-and-limitations.png)
+<img width="1440" height="811" alt="outcomes-and-limitations" src="https://github.com/user-attachments/assets/0cef4d49-0911-4e79-84d9-6f19d1888684" />
+
 
 ## Repository structure
 
