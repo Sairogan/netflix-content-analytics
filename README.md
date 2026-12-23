@@ -92,12 +92,12 @@ The report is organised into four pages.
 - Release-year trends
 - Slicers for type, year, country, and theme
 
-**Screenshot:** Add a direct screenshot from the Power BI report here when available.
 
-```text
+
+
 <img width="851" height="514" alt="1" src="https://github.com/user-attachments/assets/80ce39ac-c9e5-4e57-b962-b5db58efe81b" />
 
-```
+
 
 ### 2. Global Content Analysis
 
@@ -108,12 +108,12 @@ The report is organised into four pages.
 - Data-status distribution
 - Movies vs TV Shows by release year
 
-**Screenshot:** Add a direct screenshot from the Power BI report here when available.
 
-```text
+
+
 <img width="817" height="461" alt="2" src="https://github.com/user-attachments/assets/100dc823-930b-4246-9d93-69f7a18e7114" />
 
-```
+``
 
 ### 3. Content Performance
 
@@ -125,12 +125,12 @@ The report is organised into four pages.
 - Content age
 - Top categories
 
-**Screenshot:** Add a direct screenshot from the Power BI report here when available.
 
-```text
+
+``
 <img width="802" height="459" alt="3" src="https://github.com/user-attachments/assets/16283abc-a460-43ba-b169-96b9e3a2e566" />
 
-```
+``
 
 ### 4. Details and Data Quality
 
@@ -143,10 +143,10 @@ The report is organised into four pages.
 
 **Screenshot:** Add a direct screenshot from the Power BI report here when available.
 
-```text
+
 <img width="796" height="469" alt="4" src="https://github.com/user-attachments/assets/9b8e5fc4-40c6-4899-9d42-308d321028c7" />
 
-```
+`
 
 > **Screenshot accuracy note:** The supplied project presentation contains a summary of the four dashboard pages, but it does not contain actual captures of the Power BI report pages. The overview image above is a genuine slide from that presentation; the four page-specific screenshots should be added from Power BI rather than replaced with mock or invented dashboard images.
 
@@ -156,40 +156,40 @@ The following measures are documented in the project presentation.
 
 ### Total Content
 
-```dax
+``dax
 Total Content =
 COUNTROWS('netflix_clean')
-```
+``
 
 ### Total Movies
 
-```dax
+``dax
 Total Movies =
 CALCULATE(
     COUNTROWS('netflix_clean'),
     'netflix_clean'[type] = "Movie"
 )
-```
+
 
 ### Total TV Shows
 
-```dax
+`dax
 Total TV Shows =
 CALCULATE(
     COUNTROWS('netflix_clean'),
     'netflix_clean'[type] = "TV Show"
 )
-```
+``
 
 ### Total Content Themes
 
-```dax
+``dax
 Total Content Themes =
 CALCULATE(
     DISTINCTCOUNT('netflix_clean'[content_theme]),
     NOT(ISBLANK('netflix_clean'[content_theme]))
 )
-```
+`
 
 ## Key insights and limitations
 
@@ -213,7 +213,7 @@ CALCULATE(
 
 Suggested structure for the complete project repository:
 
-```text
+``text
 Netflix-Content-Analytics/
 │
 ├── README.md
@@ -235,7 +235,7 @@ Netflix-Content-Analytics/
     ├── 02-global-content-analysis.png
     ├── 03-content-performance.png
     └── 04-details-data-quality.png
-```
+`
 
 The data, SQL script, and `.pbix` file names above are suggested repository locations; include the files only if they are part of your project repository.
 
