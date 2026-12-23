@@ -6,22 +6,6 @@ An end-to-end descriptive analytics project using **MySQL** and **Microsoft Powe
 
 ---
 
-## Table of contents
-
-- [Project overview](#project-overview)
-- [Business problem and objectives](#business-problem-and-objectives)
-- [Dataset](#dataset)
-- [Tools and technologies](#tools-and-technologies)
-- [Project workflow](#project-workflow)
-- [Power BI dashboard](#power-bi-dashboard)
-- [DAX measures](#dax-measures)
-- [Key insights and limitations](#key-insights-and-limitations)
-- [Repository structure](#repository-structure)
-- [How to use](#how-to-use)
-- [Future improvements](#future-improvements)
-
----
-
 ## Project overview
 
 The project explores catalogue composition, release-year trends, content themes, categories, and data quality through an interactive four-page Power BI report.
@@ -111,7 +95,8 @@ The report is organised into four pages.
 **Screenshot:** Add a direct screenshot from the Power BI report here when available.
 
 ```text
-screenshots/01-executive-overview.png
+<img width="851" height="514" alt="1" src="https://github.com/user-attachments/assets/80ce39ac-c9e5-4e57-b962-b5db58efe81b" />
+
 ```
 
 ### 2. Global Content Analysis
@@ -126,7 +111,8 @@ screenshots/01-executive-overview.png
 **Screenshot:** Add a direct screenshot from the Power BI report here when available.
 
 ```text
-screenshots/02-global-content-analysis.png
+<img width="817" height="461" alt="2" src="https://github.com/user-attachments/assets/100dc823-930b-4246-9d93-69f7a18e7114" />
+
 ```
 
 ### 3. Content Performance
@@ -142,7 +128,8 @@ screenshots/02-global-content-analysis.png
 **Screenshot:** Add a direct screenshot from the Power BI report here when available.
 
 ```text
-screenshots/03-content-performance.png
+<img width="802" height="459" alt="3" src="https://github.com/user-attachments/assets/16283abc-a460-43ba-b169-96b9e3a2e566" />
+
 ```
 
 ### 4. Details and Data Quality
@@ -157,7 +144,8 @@ screenshots/03-content-performance.png
 **Screenshot:** Add a direct screenshot from the Power BI report here when available.
 
 ```text
-screenshots/04-details-data-quality.png
+<img width="796" height="469" alt="4" src="https://github.com/user-attachments/assets/9b8e5fc4-40c6-4899-9d42-308d321028c7" />
+
 ```
 
 > **Screenshot accuracy note:** The supplied project presentation contains a summary of the four dashboard pages, but it does not contain actual captures of the Power BI report pages. The overview image above is a genuine slide from that presentation; the four page-specific screenshots should be added from Power BI rather than replaced with mock or invented dashboard images.
